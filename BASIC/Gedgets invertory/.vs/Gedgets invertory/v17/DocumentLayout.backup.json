@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CODE\\LANGUAGE\\C#\\Gedgets invertory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64BF8026-EBDA-4833-8707-6F9F36695870}|Gedgets invertory\\Gedgets invertory.csproj|e:\\code\\language\\c#\\gedgets invertory\\gedgets invertory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BF8026-EBDA-4833-8707-6F9F36695870}|Gedgets invertory\\Gedgets invertory.csproj|solutionrelative:gedgets invertory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\CODE\\LANGUAGE\\C#\\Gedgets invertory\\Gedgets invertory\\Program.cs",
+              "RelativeDocumentMoniker": "Gedgets invertory\\Program.cs",
+              "ToolTip": "E:\\CODE\\LANGUAGE\\C#\\Gedgets invertory\\Gedgets invertory\\Program.cs",
+              "RelativeToolTip": "Gedgets invertory\\Program.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAYwMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T20:36:27.942Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

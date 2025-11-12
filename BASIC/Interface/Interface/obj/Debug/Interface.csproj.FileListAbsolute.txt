@@ -1,0 +1,7 @@
+E:\CODE\LANGUAGE\C#\BASIC\Interface\Interface\bin\Debug\Interface.exe.config
+E:\CODE\LANGUAGE\C#\BASIC\Interface\Interface\bin\Debug\Interface.exe
+E:\CODE\LANGUAGE\C#\BASIC\Interface\Interface\bin\Debug\Interface.pdb
+E:\CODE\LANGUAGE\C#\BASIC\Interface\Interface\obj\Debug\Interface.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\BASIC\Interface\Interface\obj\Debug\Interface.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\BASIC\Interface\Interface\obj\Debug\Interface.exe
+E:\CODE\LANGUAGE\C#\BASIC\Interface\Interface\obj\Debug\Interface.pdb

@@ -1,0 +1,7 @@
+E:\CODE\LANGUAGE\C#\Array and jack array\Array and jack array\obj\Debug\Array and jack array.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\Array and jack array\Array and jack array\obj\Debug\Array and jack array.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\Array and jack array\Array and jack array\bin\Debug\Array and jack array.exe.config
+E:\CODE\LANGUAGE\C#\Array and jack array\Array and jack array\bin\Debug\Array and jack array.exe
+E:\CODE\LANGUAGE\C#\Array and jack array\Array and jack array\bin\Debug\Array and jack array.pdb
+E:\CODE\LANGUAGE\C#\Array and jack array\Array and jack array\obj\Debug\Array and jack array.exe
+E:\CODE\LANGUAGE\C#\Array and jack array\Array and jack array\obj\Debug\Array and jack array.pdb

@@ -1,0 +1,8 @@
+E:\CODE\LANGUAGE\C#\BASIC\Abstraction\Abstraction\bin\Debug\Abstraction.exe.config
+E:\CODE\LANGUAGE\C#\BASIC\Abstraction\Abstraction\bin\Debug\Abstraction.exe
+E:\CODE\LANGUAGE\C#\BASIC\Abstraction\Abstraction\bin\Debug\Abstraction.pdb
+E:\CODE\LANGUAGE\C#\BASIC\Abstraction\Abstraction\obj\Debug\Abstraction.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\BASIC\Abstraction\Abstraction\obj\Debug\Abstraction.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\BASIC\Abstraction\Abstraction\obj\Debug\Abstraction.exe
+E:\CODE\LANGUAGE\C#\BASIC\Abstraction\Abstraction\obj\Debug\Abstraction.pdb
+E:\CODE\LANGUAGE\C#\BASIC\Abstraction\Abstraction\obj\Debug\Abstraction.exe.config

@@ -1,0 +1,7 @@
+E:\CODE\LANGUAGE\C#\Jagged array\Jagged array\obj\Debug\Jagged array.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\Jagged array\Jagged array\obj\Debug\Jagged array.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\Jagged array\Jagged array\bin\Debug\Jagged array.exe.config
+E:\CODE\LANGUAGE\C#\Jagged array\Jagged array\bin\Debug\Jagged array.exe
+E:\CODE\LANGUAGE\C#\Jagged array\Jagged array\bin\Debug\Jagged array.pdb
+E:\CODE\LANGUAGE\C#\Jagged array\Jagged array\obj\Debug\Jagged array.exe
+E:\CODE\LANGUAGE\C#\Jagged array\Jagged array\obj\Debug\Jagged array.pdb

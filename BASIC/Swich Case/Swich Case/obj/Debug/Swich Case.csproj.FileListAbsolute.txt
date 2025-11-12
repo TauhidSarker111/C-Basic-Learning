@@ -1,0 +1,7 @@
+E:\CODE\LANGUAGE\C#\Swich Case\Swich Case\obj\Debug\Swich Case.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\Swich Case\Swich Case\obj\Debug\Swich Case.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\Swich Case\Swich Case\bin\Debug\Swich Case.exe.config
+E:\CODE\LANGUAGE\C#\Swich Case\Swich Case\bin\Debug\Swich Case.exe
+E:\CODE\LANGUAGE\C#\Swich Case\Swich Case\bin\Debug\Swich Case.pdb
+E:\CODE\LANGUAGE\C#\Swich Case\Swich Case\obj\Debug\Swich Case.exe
+E:\CODE\LANGUAGE\C#\Swich Case\Swich Case\obj\Debug\Swich Case.pdb

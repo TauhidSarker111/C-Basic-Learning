@@ -1,0 +1,8 @@
+E:\CODE\LANGUAGE\C#\Basic input output variable\Basic input output variable\bin\Debug\Basic input output variable.exe.config
+E:\CODE\LANGUAGE\C#\Basic input output variable\Basic input output variable\bin\Debug\Basic input output variable.exe
+E:\CODE\LANGUAGE\C#\Basic input output variable\Basic input output variable\bin\Debug\Basic input output variable.pdb
+E:\CODE\LANGUAGE\C#\Basic input output variable\Basic input output variable\obj\Debug\Basic input output variable.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\Basic input output variable\Basic input output variable\obj\Debug\Basic input output variable.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\Basic input output variable\Basic input output variable\obj\Debug\Basic input output variable.exe
+E:\CODE\LANGUAGE\C#\Basic input output variable\Basic input output variable\obj\Debug\Basic input output variable.pdb
+E:\CODE\LANGUAGE\C#\Basic input output variable\Basic input output variable\obj\Debug\Basic input output variable.exe.config

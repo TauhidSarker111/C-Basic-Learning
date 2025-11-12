@@ -1,0 +1,8 @@
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\automatic properties or direct properties\automatic properties or direct properties\bin\Debug\automatic properties or direct properties.exe.config
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\automatic properties or direct properties\automatic properties or direct properties\bin\Debug\automatic properties or direct properties.exe
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\automatic properties or direct properties\automatic properties or direct properties\bin\Debug\automatic properties or direct properties.pdb
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\automatic properties or direct properties\automatic properties or direct properties\obj\Debug\automatic properties or direct properties.csproj.AssemblyReference.cache
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\automatic properties or direct properties\automatic properties or direct properties\obj\Debug\automatic properties or direct properties.csproj.CoreCompileInputs.cache
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\automatic properties or direct properties\automatic properties or direct properties\obj\Debug\automatic properties or direct properties.exe
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\automatic properties or direct properties\automatic properties or direct properties\obj\Debug\automatic properties or direct properties.pdb
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\automatic properties or direct properties\automatic properties or direct properties\obj\Debug\automatic properties or direct properties.exe.config

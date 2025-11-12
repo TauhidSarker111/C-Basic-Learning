@@ -1,0 +1,8 @@
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Class and Object with Public Access\Class and Object with Public Access\bin\Debug\Class and Object with Public Access.exe.config
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Class and Object with Public Access\Class and Object with Public Access\bin\Debug\Class and Object with Public Access.exe
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Class and Object with Public Access\Class and Object with Public Access\bin\Debug\Class and Object with Public Access.pdb
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Class and Object with Public Access\Class and Object with Public Access\obj\Debug\Class and Object with Public Access.csproj.AssemblyReference.cache
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Class and Object with Public Access\Class and Object with Public Access\obj\Debug\Class and Object with Public Access.csproj.CoreCompileInputs.cache
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Class and Object with Public Access\Class and Object with Public Access\obj\Debug\Class and Object with Public Access.exe
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Class and Object with Public Access\Class and Object with Public Access\obj\Debug\Class and Object with Public Access.pdb
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Class and Object with Public Access\Class and Object with Public Access\obj\Debug\Class and Object with Public Access.exe.config

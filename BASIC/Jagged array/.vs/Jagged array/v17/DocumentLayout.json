@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CODE\\LANGUAGE\\C#\\Jagged array\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21F250B9-0914-4AB4-967E-26CEAD3BFC7D}|Jagged array\\Jagged array.csproj|e:\\code\\language\\c#\\jagged array\\jagged array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F250B9-0914-4AB4-967E-26CEAD3BFC7D}|Jagged array\\Jagged array.csproj|solutionrelative:jagged array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\CODE\\LANGUAGE\\C#\\Jagged array\\Jagged array\\Program.cs",
+              "RelativeDocumentMoniker": "Jagged array\\Program.cs",
+              "ToolTip": "E:\\CODE\\LANGUAGE\\C#\\Jagged array\\Jagged array\\Program.cs",
+              "RelativeToolTip": "Jagged array\\Program.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAYwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T00:25:45.719Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

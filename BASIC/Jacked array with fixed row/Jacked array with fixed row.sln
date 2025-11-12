@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jacked array with fixed row", "Jacked array with fixed row\Jacked array with fixed row.csproj", "{DA33BB50-7740-4E86-A139-02A3818A2FE6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DA33BB50-7740-4E86-A139-02A3818A2FE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA33BB50-7740-4E86-A139-02A3818A2FE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA33BB50-7740-4E86-A139-02A3818A2FE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA33BB50-7740-4E86-A139-02A3818A2FE6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FAD939E8-D5B8-48F4-9E05-942A20773A7B}
+	EndGlobalSection
+EndGlobal

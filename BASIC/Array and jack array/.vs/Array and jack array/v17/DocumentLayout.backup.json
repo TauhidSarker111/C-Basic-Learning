@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CODE\\LANGUAGE\\C#\\Array and jack array\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E7A6F7C-08E5-497A-8BD8-1CA158D7C06E}|Array and jack array\\Array \u0026 Jagged Array (Without Input).csproj|e:\\code\\language\\c#\\array and jack array\\array and jack array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E7A6F7C-08E5-497A-8BD8-1CA158D7C06E}|Array and jack array\\Array \u0026 Jagged Array (Without Input).csproj|solutionrelative:array and jack array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\CODE\\LANGUAGE\\C#\\Array and jack array\\Array and jack array\\Program.cs",
+              "RelativeDocumentMoniker": "Array and jack array\\Program.cs",
+              "ToolTip": "E:\\CODE\\LANGUAGE\\C#\\Array and jack array\\Array and jack array\\Program.cs",
+              "RelativeToolTip": "Array and jack array\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T20:25:12.433Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

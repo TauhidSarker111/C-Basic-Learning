@@ -1,0 +1,8 @@
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Constructor and Destructor\Constructor and Destructor\bin\Debug\Constructor and Destructor.exe.config
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Constructor and Destructor\Constructor and Destructor\bin\Debug\Constructor and Destructor.exe
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Constructor and Destructor\Constructor and Destructor\bin\Debug\Constructor and Destructor.pdb
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Constructor and Destructor\Constructor and Destructor\obj\Debug\Constructor and Destructor.csproj.AssemblyReference.cache
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Constructor and Destructor\Constructor and Destructor\obj\Debug\Constructor and Destructor.csproj.CoreCompileInputs.cache
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Constructor and Destructor\Constructor and Destructor\obj\Debug\Constructor and Destructor.exe
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Constructor and Destructor\Constructor and Destructor\obj\Debug\Constructor and Destructor.pdb
+E:\CODE\CODE ALL IDE\VISUAL STUDIO\Constructor and Destructor\Constructor and Destructor\obj\Debug\Constructor and Destructor.exe.config

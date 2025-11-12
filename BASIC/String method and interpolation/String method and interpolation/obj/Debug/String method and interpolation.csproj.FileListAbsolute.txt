@@ -1,0 +1,8 @@
+E:\CODE\LANGUAGE\C#\String method and interpolation\String method and interpolation\bin\Debug\String method and interpolation.exe.config
+E:\CODE\LANGUAGE\C#\String method and interpolation\String method and interpolation\bin\Debug\String method and interpolation.exe
+E:\CODE\LANGUAGE\C#\String method and interpolation\String method and interpolation\bin\Debug\String method and interpolation.pdb
+E:\CODE\LANGUAGE\C#\String method and interpolation\String method and interpolation\obj\Debug\String method and interpolation.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\String method and interpolation\String method and interpolation\obj\Debug\String method and interpolation.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\String method and interpolation\String method and interpolation\obj\Debug\String method and interpolation.exe
+E:\CODE\LANGUAGE\C#\String method and interpolation\String method and interpolation\obj\Debug\String method and interpolation.pdb
+E:\CODE\LANGUAGE\C#\String method and interpolation\String method and interpolation\obj\Debug\String method and interpolation.exe.config

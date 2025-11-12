@@ -1,0 +1,7 @@
+E:\CODE\LANGUAGE\C#\Jacked array with fixed row\Jacked array with fixed row\bin\Debug\Jacked array with fixed row.exe.config
+E:\CODE\LANGUAGE\C#\Jacked array with fixed row\Jacked array with fixed row\bin\Debug\Jacked array with fixed row.exe
+E:\CODE\LANGUAGE\C#\Jacked array with fixed row\Jacked array with fixed row\bin\Debug\Jacked array with fixed row.pdb
+E:\CODE\LANGUAGE\C#\Jacked array with fixed row\Jacked array with fixed row\obj\Debug\Jacked array with fixed row.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\Jacked array with fixed row\Jacked array with fixed row\obj\Debug\Jacked array with fixed row.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\Jacked array with fixed row\Jacked array with fixed row\obj\Debug\Jacked array with fixed row.exe
+E:\CODE\LANGUAGE\C#\Jacked array with fixed row\Jacked array with fixed row\obj\Debug\Jacked array with fixed row.pdb

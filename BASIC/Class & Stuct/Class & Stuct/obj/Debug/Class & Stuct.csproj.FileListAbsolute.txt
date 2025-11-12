@@ -1,0 +1,7 @@
+E:\CODE\LANGUAGE\C#\Class & Stuct\Class & Stuct\bin\Debug\Class & Stuct.exe.config
+E:\CODE\LANGUAGE\C#\Class & Stuct\Class & Stuct\bin\Debug\Class & Stuct.exe
+E:\CODE\LANGUAGE\C#\Class & Stuct\Class & Stuct\bin\Debug\Class & Stuct.pdb
+E:\CODE\LANGUAGE\C#\Class & Stuct\Class & Stuct\obj\Debug\Class & Stuct.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\Class & Stuct\Class & Stuct\obj\Debug\Class & Stuct.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\Class & Stuct\Class & Stuct\obj\Debug\Class & Stuct.exe
+E:\CODE\LANGUAGE\C#\Class & Stuct\Class & Stuct\obj\Debug\Class & Stuct.pdb

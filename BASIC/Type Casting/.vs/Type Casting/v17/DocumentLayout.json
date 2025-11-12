@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CODE\\LANGUAGE\\C#\\Type Casting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7579C732-BFA5-49C0-903B-42319B19F475}|Type Casting\\Type Casting.csproj|e:\\code\\language\\c#\\type casting\\type casting\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7579C732-BFA5-49C0-903B-42319B19F475}|Type Casting\\Type Casting.csproj|solutionrelative:type casting\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\CODE\\LANGUAGE\\C#\\Type Casting\\Type Casting\\Program.cs",
+              "RelativeDocumentMoniker": "Type Casting\\Program.cs",
+              "ToolTip": "E:\\CODE\\LANGUAGE\\C#\\Type Casting\\Type Casting\\Program.cs",
+              "RelativeToolTip": "Type Casting\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T05:40:38.617Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

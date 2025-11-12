@@ -1,0 +1,8 @@
+E:\CODE\LANGUAGE\C#\Inheritance\Inheritance\bin\Debug\Inheritance.exe.config
+E:\CODE\LANGUAGE\C#\Inheritance\Inheritance\bin\Debug\Inheritance.exe
+E:\CODE\LANGUAGE\C#\Inheritance\Inheritance\bin\Debug\Inheritance.pdb
+E:\CODE\LANGUAGE\C#\Inheritance\Inheritance\obj\Debug\Inheritance.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\Inheritance\Inheritance\obj\Debug\Inheritance.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\Inheritance\Inheritance\obj\Debug\Inheritance.exe
+E:\CODE\LANGUAGE\C#\Inheritance\Inheritance\obj\Debug\Inheritance.pdb
+E:\CODE\LANGUAGE\C#\Inheritance\Inheritance\obj\Debug\Inheritance.exe.config

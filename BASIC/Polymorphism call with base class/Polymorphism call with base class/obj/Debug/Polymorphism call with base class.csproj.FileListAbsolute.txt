@@ -1,0 +1,7 @@
+E:\CODE\LANGUAGE\C#\Polymorphism call with base class\Polymorphism call with base class\bin\Debug\Polymorphism call with base class.exe.config
+E:\CODE\LANGUAGE\C#\Polymorphism call with base class\Polymorphism call with base class\bin\Debug\Polymorphism call with base class.exe
+E:\CODE\LANGUAGE\C#\Polymorphism call with base class\Polymorphism call with base class\bin\Debug\Polymorphism call with base class.pdb
+E:\CODE\LANGUAGE\C#\Polymorphism call with base class\Polymorphism call with base class\obj\Debug\Polymorphism call with base class.csproj.AssemblyReference.cache
+E:\CODE\LANGUAGE\C#\Polymorphism call with base class\Polymorphism call with base class\obj\Debug\Polymorphism call with base class.csproj.CoreCompileInputs.cache
+E:\CODE\LANGUAGE\C#\Polymorphism call with base class\Polymorphism call with base class\obj\Debug\Polymorphism call with base class.exe
+E:\CODE\LANGUAGE\C#\Polymorphism call with base class\Polymorphism call with base class\obj\Debug\Polymorphism call with base class.pdb
